@@ -1,0 +1,351 @@
+/* RESET E FUNDO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: radial-gradient(circle, #1a0b2e, #0a0510);
+    color: #fff;
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.background-blobs {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+.blob {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    filter: blur(100px);
+    border-radius: 50%;
+    opacity: 0.15;
+}
+
+.b-blue {
+    background: #6366f1;
+    top: -10%;
+    left: -10%;
+}
+
+.b-purple {
+    background: #a855f7;
+    bottom: -10%;
+    right: -10%;
+}
+
+.main-container {
+    max-width: 1100px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 25px;
+    padding: 25px;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.nav-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-pic {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #a855f7;
+    background: url(img/Eu3.jpg.jpeg) no-repeat center center;
+    background-size: cover;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 0.85rem;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+    color: #a855f7;
+}
+
+/* BANNER */
+.main-banner {
+    width: 100%;
+    height: 300px;
+    border-radius: 15px;
+    background: url(img/Eu2.jpg) no-repeat center center;
+    background-size: cover;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* SEÇÕES */
+.title-section {
+    border-left: 4px solid #a855f7;
+    padding-left: 12px;
+    margin: 40px 0 15px;
+    font-size: 1.4rem;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* --- CARDS LARGOS (JOGOS E SÉRIES) --- */
+.grid-largo {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    /* Aumenta a largura mínima lateral */
+    margin-bottom: 30px;
+}
+
+.card-largo {
+    height: 220px;
+    /* Altura menor para dar o efeito horizontal */
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.4s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-size: cover;
+    background-position: center 25%;
+    /* Ajusta para mostrar rostos que ficam no topo */
+    display: flex;
+    align-items: flex-end;
+}
+
+.card-largo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.card-tag {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* IMAGENS CARDS */
+.valorant {
+    background-image: url(img/valorant.jpg);
+}
+
+.hollow-knight {
+    background-image: url(img/Hollow_Knight_2026_cover_art.jpg);
+}
+
+.cuphead {
+    background-image: url(img/Cuphead\ 2.jpg);
+}
+
+.arcane {
+    background-image: url(img/Arcane.jpg);
+}
+
+.b99 {
+    background-image: url(img/brooklyn\ 99.jpg);
+}
+
+.inside-job {
+    background-image: url(img/Inside\ job.jpg);
+}
+
+.invencivel {
+    background-image: url(img/Invecível.jpg);
+}
+
+/* --- OUTRAS SEÇÕES --- */
+.card-love {
+    width: 100%;
+    max-width: 450px;
+    height: 400px;
+    margin: 0 auto;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid #ff69b4;
+    background: url(img/myn.jpeg) no-repeat center center;
+    background-size: cover;
+}
+
+.card-overlay-love {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(transparent, #000);
+    text-align: center;
+    color: #ff69b4;
+    font-weight: bold;
+}
+
+.pokemon-grid {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+}
+
+.pokemon-card {
+    height: 210px;
+    border-radius: 12px;
+    border: 3px solid #ffd700;
+    background: #1e293b no-repeat center center;
+    background-size: contain;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+}
+
+.p-name {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    color: #ffd700;
+    text-align: center;
+    padding: 5px;
+    font-size: 0.7rem;
+    font-weight: bold;
+}
+
+.badge {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: #ffd700;
+    color: #000;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.6rem;
+}
+
+.gengar {
+    background-image: url(img/gengar.jpg);
+}
+
+.nidoking {
+    background-image: url(img/nidoking.jpg);
+}
+
+.dragonite {
+    background-image: url(img/dragonite.jpg);
+}
+
+.scrafty {
+    background-image: url(img/scrafyt.jpg);
+}
+
+.swampert {
+    background-image: url(img/Swampert.jpg);
+}
+
+.incineroar {
+    background-image: url(img/Incineroar.jpg);
+}
+
+.friends-grid {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+}
+
+.friend-card {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 12px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.f-photo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #a855f7;
+    background-size: cover;
+    background-position: center center;
+}
+
+.img-adonai {
+    background-image: url(img/adonaigordo.jpeg);
+}
+
+.img-berg {
+    background-image: url(img/berg.jpeg);
+}
+
+.img-felipe {
+    background-image: url(img/fefe.jpg);
+}
+
+.img-jao {
+    background-image: url(img/jãocachorrinha.jpeg);
+}
+
+.img-mariana {
+    background-image: url(img/mariana.jpeg);
+}
+
+.img-michel {
+    background-image: url(img/michelsad.jpeg);
+}
+
+.img-murilo {
+    background-image: url(img/murilo\ sedutor.jpeg);
+}
+
+.img-paulo {
+    background-image: url(img/macaco\ burro.jpg);
+}
+
+.img-paulo-beirão {
+    background-image: url(img/neguinho.jpeg);
+}
+
+.img-vinicius {
+    background-image: url(img/vinilindo.jpeg);
+}
+
+footer {
+    text-align: center;
+    opacity: 0.4;
+    font-size: 0.7rem;
+    padding: 20px;
+}
